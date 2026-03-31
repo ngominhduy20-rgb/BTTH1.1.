@@ -1,0 +1,35 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    int tu1, mau1, tu2, mau2;
+    int tuTong, mauTong, tuHieu, mauHieu, tuTich, mauTich, tuThuong, mauThuong;
+    cout << "Nhap phan so thu nhat (tu mau): ";
+    cin >> tu1 >> mau1;
+    cout << "Nhap phan so thu hai (tu mau): ";
+    cin >> tu2 >> mau2;
+    if (mau1 == 0 || mau2 == 0) {
+        cout << "Mau so phai khac 0!" << endl;
+        return 0;
+    }
+    tuTong = tu1 * mau2 + tu2 * mau1;
+    mauTong = mau1 * mau2;
+    tuHieu = tu1 * mau2 - tu2 * mau1;
+    mauHieu = mau1 * mau2;
+    tuTich = tu1 * tu2;
+    mauTich = mau1 * mau2;
+    tuThuong = tu1 * mau2;
+    mauThuong = mau1 * tu2;
+    cout << "\n--- Ket qua ---" << endl;
+    cout << "Tong: " << tuTong << "/" << mauTong << endl;
+    cout << "Hieu: " << tuHieu << "/" << mauHieu << endl;
+    cout << "Tich: " << tuTich << "/" << mauTich << endl;
+    if (tu2 != 0) {
+        cout << "Thuong: " << tuThuong << "/" << mauThuong << endl;
+    } else {
+        cout << "Khong the chia vi phan so thu hai bang 0." << endl;
+    }
+
+    return 0;
+}
